@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>Aberto a vagas, projetos e parcerias.</b> Veja o <a href="https://portfoliodvti.netlify.app">portfólio</a>.
+  <b>Aberto a projetos, parcerias e oportunidades.</b> Veja o <a href="https://portfoliodvti.netlify.app">portfólio</a>.
 </p>
 
 ###
@@ -18,10 +18,10 @@
 
 | Projeto | O que faz | Tecnologias | Links |
 | --- | --- | --- | --- |
-| **Checklist Romestur** | Inspeção de ônibus, micro-ônibus e vans antes da viagem: 32 itens, fotos, assinatura, histórico por veículo e relatório em PDF | JavaScript, Supabase | [Site](https://checklistromestur.netlify.app) · [Código](https://github.com/davjd-svg/checklist-) |
+| **Checklist Romestur** | Inspeção de ônibus, micro-ônibus e vans antes da viagem: 32 itens, fotos, assinatura, histórico por veículo e relatório em PDF | JavaScript, Supabase | [Código](https://github.com/davjd-svg/checklist-) |
 | **DSGQ Gestão da Qualidade** | Site institucional com pedido de orçamento, galeria de eventos e contato por WhatsApp | HTML, CSS, JavaScript | [Site](https://www.dsgqqualidade.com.br) · [Código](https://github.com/davjd-svg/dsqg) |
 | **Solução Consultoria e Estratégia** | Site institucional de consultoria em qualidade e gestão de frotas | HTML, CSS, JavaScript | [Site](https://solucaoconsultoriaest.com.br) · [Código](https://github.com/davjd-svg/solucaoconsultoria) |
-| **Pesquisa de satisfação Romestur** | Pesquisa de opinião dos passageiros | HTML, CSS, JavaScript | [Site](https://romestur.netlify.app) · [Código](https://github.com/davjd-svg/romestur) |
+| **Pesquisa de satisfação Romestur** | Pesquisa de opinião dos passageiros | HTML, CSS, JavaScript | [Código](https://github.com/davjd-svg/romestur) |
 
 ###
 
