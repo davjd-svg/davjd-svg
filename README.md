@@ -1,17 +1,31 @@
 
-<h1 align="center">Hey 👋 What's Up?</h1>
+<h1 align="center">David Vieira</h1>
 
-<h2 align="center">I'm David Vieira</h2>
-
-<h3 align="center">Software Engineering Student</h3>
+<h3 align="center">Desenvolvedor web | Sistemas para frota, qualidade e operação</h3>
 
 <p align="center">
-  Always learning, building projects and developing new skills.
+  Crio sites e sistemas web para empresas. Estudo Engenharia de Software na Unicesumar e sou Técnico em Mecânica pelo SENAI,<br>
+  com experiência em qualidade e controle de processos.
+</p>
+
+<p align="center">
+  <b>Aberto a vagas, projetos e parcerias.</b> Veja o <a href="https://portfoliodvti.netlify.app">portfólio</a>.
 </p>
 
 ###
 
-<h3 align="center">Technologies & Tools</h3>
+<h3 align="center">Projetos</h3>
+
+| Projeto | O que faz | Tecnologias | Links |
+| --- | --- | --- | --- |
+| **Checklist Romestur** | Inspeção de ônibus, micro-ônibus e vans antes da viagem: 32 itens, fotos, assinatura, histórico por veículo e relatório em PDF | JavaScript, Supabase | [Site](https://checklistromestur.netlify.app) · [Código](https://github.com/davjd-svg/checklist-) |
+| **DSGQ Gestão da Qualidade** | Site institucional com pedido de orçamento, galeria de eventos e contato por WhatsApp | HTML, CSS, JavaScript | [Site](https://www.dsgqqualidade.com.br) · [Código](https://github.com/davjd-svg/dsqg) |
+| **Solução Consultoria e Estratégia** | Site institucional de consultoria em qualidade e gestão de frotas | HTML, CSS, JavaScript | [Site](https://solucaoconsultoriaest.com.br) · [Código](https://github.com/davjd-svg/solucaoconsultoria) |
+| **Pesquisa de satisfação Romestur** | Pesquisa de opinião dos passageiros | HTML, CSS, JavaScript | [Site](https://romestur.netlify.app) · [Código](https://github.com/davjd-svg/romestur) |
+
+###
+
+<h3 align="center">Tecnologias e ferramentas</h3>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
@@ -31,7 +45,7 @@
 
 ###
 
-<h3 align="center">Connect with me</h3>
+<h3 align="center">Contato</h3>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/david-vinicius-da-silva-vieira-8ba149261" target="_blank">
@@ -47,7 +61,7 @@
 
 ###
 
-<h3 align="center">GitHub Statistics</h3>
+<h3 align="center">Estatísticas do GitHub</h3>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=davjd-svg&theme=dracula&hide_border=true" height="150" alt="GitHub Streak" />
@@ -55,7 +69,7 @@
 
 ###
 
-<h3 align="center">My Contributions</h3>
+<h3 align="center">Minhas contribuições</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davjd-svg/davjd-svg/output/pacman-contribution-graph-dark.svg">
@@ -66,5 +80,5 @@
 ###
 
 <p align="center">
-  <i>Thanks for visiting my profile! 🚀</i>
+  <i>Obrigado pela visita!</i>
 </p>
